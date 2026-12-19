@@ -57,14 +57,3 @@
 | 🔄 [**opencode-skills-refresh**](https://github.com/xross/opencode-skills-refresh) | An OpenCode plugin that refreshes Git-backed skills without a restart |
 
 I've also worked on XMOS's USB Audio stack ([lib_xud](https://github.com/xmos/lib_xud), [lib_xua](https://github.com/xmos/lib_xua), [sw_usb_audio](https://github.com/xmos/sw_usb_audio)) and on [xskills](https://github.com/xmos/xskills), XMOS's AI coding-agent skills for xcore development.
-
----
-
-### 📊 GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=xross&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xross&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=html,css" alt="Top languages" />
-
-</div>
