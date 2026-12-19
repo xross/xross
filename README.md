@@ -18,7 +18,7 @@
 ### 🧠 About me
 
 - 🏢 I run the team that builds the libraries and reference applications for **xcore**, XMOS's multi-core, hardware-threaded microcontroller
-- ⚙️ Most of what I write is embedded **C** and **XC**, along with the tests and host tools that go with it
+- ⚙️ Most of the public software that I write is embedded **C** and **XC**, along with the tests and host tools that go with it
 - 🔌 USB, audio, networking and displays come up a lot
 - 🤖 Lately I've been building AI coding-agent tooling for xcore development
 
